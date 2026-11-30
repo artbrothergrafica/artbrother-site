@@ -802,13 +802,19 @@
     </div>
     <script>
       // Apenas um vídeo da galeria pode reproduzir por vez.
-      document.getElementById('videos').addEventListener('play', function(evento) {
-        const atual = evento.target;
-        if (!(atual instanceof HTMLVideoElement) || atual.paused) return;
-        this.querySelectorAll('video').forEach(function(video) {
-          if (video !== atual && !video.paused) video.pause();
-        });
-      }, true);
+      (function() {
+        const galeria = document.getElementById('videos');
+        function pausarDemais(evento) {
+          const atual = evento.target;
+          if (!(atual instanceof HTMLVideoElement) || atual.paused) return;
+          galeria.querySelectorAll('video').forEach(function(video) {
+            if (video !== atual && !video.paused) video.pause();
+          });
+        }
+        // Captura eventos nativos, inclusive de vídeos inseridos depois.
+        galeria.addEventListener('play', pausarDemais, true);
+        galeria.addEventListener('playing', pausarDemais, true);
+      })();
     </script>
     <div class="videos-grade">
       <!-- Para novos comerciais, adicionar outro article.video-card com vídeo, capa, duração e link do produto. -->
