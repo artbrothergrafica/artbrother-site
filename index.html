@@ -800,6 +800,16 @@
       <h2 id="titulo-videos">Galeria de vídeos</h2>
       <p>Veja nossos produtos em ação! Conheça os detalhes e acabamentos dos trabalhos produzidos aqui na Art Brother.</p>
     </div>
+    <script>
+      // Apenas um vídeo da galeria pode reproduzir por vez.
+      document.getElementById('videos').addEventListener('play', function(evento) {
+        const atual = evento.target;
+        if (!(atual instanceof HTMLVideoElement) || atual.paused) return;
+        this.querySelectorAll('video').forEach(function(video) {
+          if (video !== atual && !video.paused) video.pause();
+        });
+      }, true);
+    </script>
     <div class="videos-grade">
       <!-- Para novos comerciais, adicionar outro article.video-card com vídeo, capa, duração e link do produto. -->
       <template id="modelo-video-agendas-2027">
