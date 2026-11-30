@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'art-brother-';
-const CACHE_NAME = CACHE_PREFIX + 'galerias1';
+const CACHE_NAME = CACHE_PREFIX + 'videos20261130';
 const CORE_ASSETS = [
  './banner-sazonal.js?v=natal2026','./img/brotherzinho-natal-2026.webp',
  './index.html','./catalogo/index.html','./404.html','./style.css?v=galerias1','./script.js?v=galerias1',
