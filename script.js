@@ -104,6 +104,15 @@ const galeriasProdutos = {
     {src:'img/livros-cadernos-wire-o-1.webp',alt:'Livros e cadernos na bancada da Art Brother',legenda:'Livros e cadernos Wire-O na bancada da gráfica'},
     {src:'img/livros-cadernos-wire-o-2.webp',alt:'Livros e cadernos personalizados expostos na Art Brother',legenda:'Livros e Cadernos Personalizados Wire-O — Produção Art Brother'}
   ],
+  'planner-2027': [
+    {src:'img/produtos/planner-2027.jpg', alt:'Capa com folhagem dourada, elástico e Wire-O', legenda:'Planner 2027 · exemplo de capa enviada pela cliente'},
+    {src:'img/produtos/planner-miolo.jpg', alt:'Páginas internas do planner', legenda:'Miolo escolhido pela cliente'},
+    {src:'img/produtos/planner-wire.jpg', alt:'Detalhe dos anéis brancos de metal', legenda:'Acabamento em Wire-O'}
+  ],
+  'kits-festa': [
+    {src:'img/galeria/festas-eventos-kit-completo.webp', alt:'Caixas e rótulos em tema neon', legenda:'Kit personalizado para festa'},
+    {src:'img/galeria/festas-eventos-kits-adesivos.webp', alt:'Adesivos e rótulos do kit', legenda:'Adesivos e rótulos combinando com o tema'}
+  ],
   'agenda-2027': [{ src:'img/produtos/agenda.webp', alt:'Agenda 2027 com capa personalizada', legenda:'Agenda 2027 · imagem ilustrativa' }],
   'livro-colorir': [
     { src:'img/produtos/bobzinho.webp', alt:'Arte colorida de Bobzinho e sua turma', legenda:'Arte da capa de Bobzinho e sua turma' },

@@ -1,9 +1,9 @@
 const CACHE_PREFIX = 'art-brother-';
-const CACHE_NAME = CACHE_PREFIX + 'catalogo20261207';
+const CACHE_NAME = CACHE_PREFIX + 'planner2027-1';
 const CORE_ASSETS = [
  './banner-sazonal.js?v=natal2026','./img/brotherzinho-natal-2026.webp',
- './index.html','./catalogo/index.html','./404.html','./style.css?v=galerias1','./script.js?v=galerias1',
- './logo.png','./img/brotherzinho-vitrine.webp','./site.webmanifest?v=7.2.0',
+ './index.html','./catalogo/index.html','./404.html','./style.css?v=planner2027-1','./script.js?v=planner2027-1',
+ './img/produtos/planner-2027.jpg','./img/planner-2027-poster.jpg','./img/catalogo-2027.jpg','./logo.png','./img/brotherzinho-vitrine.webp','./site.webmanifest?v=planner2027-1',
  './favicon/favicon-192x192.png','./favicon/favicon-512x512.png'
 ];
 self.addEventListener('install', event => {

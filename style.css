@@ -1374,3 +1374,7 @@ footer p {margin:0 0 6px}
 @media(max-width:720px) {
   .abertura-natal .abertura-mascote img {margin:18px 0 20px}
 }
+
+#produto-planner-2027 .produto-capa, #produto-planner-2027 .produto-capa button {background:#301039}
+#produto-planner-2027 .produto-capa img {object-fit:contain;mix-blend-mode:normal}
+@media(max-width:480px){#videos .videos-grade {grid-template-columns:minmax(0,340px);justify-content:center}}
